@@ -1,0 +1,11 @@
+[
+  {"question": "What did I build during the TCS internship?", "keyword": "Service Cloud", "answerable": true},
+  {"question": "Which vector search library did SportSentinel use?", "keyword": "FAISS", "answerable": true},
+  {"question": "What automation tool was used to route service requests?", "keyword": "Flow Builder", "answerable": true},
+  {"question": "Which library did SolarScope use for computer vision?", "keyword": "OpenCV", "answerable": true},
+  {"question": "What is the capital of France?", "answerable": false},
+  {"question": "What is my salary at TCS?", "answerable": false},
+  {"question": "Who won the 2018 FIFA World Cup?", "answerable": false},
+  {"question": "Which dataset was used for PBL 2 clustering?", "keyword": "Mall Customers", "answerable": true},
+  {"question": "Which dataset was used for PBL 3?", "keyword": "Credit Risk", "answerable": true}
+]
